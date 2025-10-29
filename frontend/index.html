@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🛍 Shopping Checklist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Shopping Checklist</h1>
+
+  <form id="shoppingForm">
+    <input type="text" id="itemName" placeholder="Item Name" required>
+    <input type="number" id="quantity" placeholder="Quantity" required>
+    <select id="category" required>
+      <option value="" disabled selected>Choose Category</option>
+      <option value="Stationery">Stationery</option>
+      <option value="Fruits">Fruits</option>
+      <option value="Veggies">Veggies</option>
+      <option value="Dairy">Dairy</option>
+      <option value="Snacks">Snacks</option>
+    </select>
+    <button type="submit">Add Item</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Category</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="shoppingList"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
